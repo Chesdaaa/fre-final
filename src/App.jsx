@@ -13,7 +13,7 @@ function App() {
       description: "Fried rice with vegetables and egg.",
       price: 6000,
       category: "Rice",
-      image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600",
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5QRjF57ry-JUWJRPmbnIG3fMJeQDrzUmac0AdFJ_l8g&s=10",
       popular: true
     },
     {
@@ -22,7 +22,7 @@ function App() {
       description: "Traditional Khmer noodle soup.",
       price: 7000,
       category: "Noodles",
-      image: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600",
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCey9zvr0VpWZJBnz52s87GlHQpzNPQSlOG9qz2MMew&s=10",
       popular: true
     },
     {
@@ -31,7 +31,7 @@ function App() {
       description: "Stir-fried beef with fresh vegetables.",
       price: 9000,
       category: "Rice",
-      image: "https://spicygelato.kitchen/wp-content/uploads/2022/03/BeefLokLak-scaled.jpg"
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWUV-5Om9knyQ1V_54q0WCsVTutsBojpY6_skB8fo7NQ&s=10"
     },
     {
       id: 4,
@@ -39,7 +39,7 @@ function App() {
       description: "Khmer steamed coconut fish curry.",
       price: 10000,
       category: "Rice",
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLtm6pqLhOizyLt9ou-dfldLbWb0AkrpnyV3ObzkxGFg&s=10",
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr_j88LMxehu_Q4uSODz4ICi_Gj4FLXqnCaSR_qfd8dQ&s=10",
       soldOut: true
     },
     {
@@ -48,7 +48,7 @@ function App() {
       description: "Khmer noodles with fish gravy.",
       price: 5000,
       category: "Noodles",
-      image: "https://images.unsplash.com/photo-1555126634-323283e090fa?w=600"
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP1NtswQyZPhWnsMlObe7P9KlCiA9p52QDK7Fdv2ysjw&s=10"
     },
     {
       id: 6,
@@ -56,7 +56,7 @@ function App() {
       description: "Fresh coffee served with ice.",
       price: 4000,
       category: "Drinks",
-      image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2ssGujijbFS5MWfol7c6fi0mga-dUch6G-O98TyhrTg&s=10"
     }
   ];
 
